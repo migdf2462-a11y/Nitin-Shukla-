@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "bundle_name": "hindi_6l_2026-09-02",
+  "language": "hindi",
+  "bos_before_voice_file": "bos_before_voice.npy",
+  "tokenizer_file": "tokenizer.model",
+  "insert_bos_before_voice": true,
+  "append_terminal_punctuation": false,
+  "quantization_profile": "mlp_only_dynamic_int8",
+  "flow_lm_main_quantized_ops": ["linear1/MatMul", "linear2/MatMul"],
+  "conditioning_dim": 1024,
+  "latent_dim": 32,
+  "frame_rate": 12.5,
+  "sample_rate": 24000,
+  "samples_per_frame": 1920,
+  "max_token_per_chunk": 50,
+  "model_recommended_frames_after_eos": null,
+  "remove_semicolons": false,
+  "pad_with_spaces_for_short_inputs": false
+}

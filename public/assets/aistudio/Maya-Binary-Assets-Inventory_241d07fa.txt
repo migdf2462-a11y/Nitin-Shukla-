@@ -1,0 +1,104 @@
+MAYA v5.2.71 — BINARY ASSET INVENTORY (NOT THE BINARY FILES)
+This file only lists names and sizes. It does not contain executable libraries, model weights, or audio data.
+Use it to identify which original binary assets need separate transfer if your tool supports them.
+
+jadx-source/resources/assets/dexopt/baseline.prof	14755 bytes
+jadx-source/resources/assets/dexopt/baseline.profm	1565 bytes
+jadx-source/resources/assets/dtln/dtln_aec_128_1.tflite	1996600 bytes
+jadx-source/resources/assets/dtln/dtln_aec_128_2.tflite	5277012 bytes
+jadx-source/resources/assets/guardian/README.txt	2195 bytes
+jadx-source/resources/assets/guardian/models.json	713 bytes
+jadx-source/resources/assets/guardian/silero_vad.tflite	663596 bytes
+jadx-source/resources/assets/hasi/laugh_head.bin	4132 bytes
+jadx-source/resources/assets/hasi/yamnet.tflite	5075024 bytes
+jadx-source/resources/assets/licences/cc-by-4.0.txt	19051 bytes
+jadx-source/resources/assets/licences/dtln-aec-mit.txt	1096 bytes
+jadx-source/resources/assets/licences/fluentui-emoji-mit.txt	1162 bytes
+jadx-source/resources/assets/licences/indus-pocket-tts-licence.txt	1817 bytes
+jadx-source/resources/assets/licences/jetbrains-mono-ofl.txt	4491 bytes
+jadx-source/resources/assets/licences/kyutai-pocket-tts-code-mit.txt	1124 bytes
+jadx-source/resources/assets/licences/lilita-one-ofl.txt	4486 bytes
+jadx-source/resources/assets/licences/nunito-ofl.txt	4478 bytes
+jadx-source/resources/assets/licences/onnxruntime-mit.txt	1094 bytes
+jadx-source/resources/assets/licences/onnxruntime-third-party.txt	345046 bytes
+jadx-source/resources/assets/licences/pocket-tts-hindi-notice.txt	4674 bytes
+jadx-source/resources/assets/licences/pockettts-cpp-mit.txt	1087 bytes
+jadx-source/resources/assets/licences/sentencepiece-apache-2.0.txt	11558 bytes
+jadx-source/resources/assets/licences/sentencepiece-third-party.txt	15413 bytes
+jadx-source/resources/assets/licences/webrtc-bsd-3.txt	3019 bytes
+jadx-source/resources/assets/licences/webrtc-third-party.txt	18905 bytes
+jadx-source/resources/assets/macros/builtin_macros.json	7292 bytes
+jadx-source/resources/assets/mlkit_barcode_models/barcode_ssd_mobilenet_v1_dmp25_quant.tflite	390456 bytes
+jadx-source/resources/assets/mlkit_barcode_models/oned_auto_regressor_mobile.tflite	213880 bytes
+jadx-source/resources/assets/mlkit_barcode_models/oned_feature_extractor_mobile.tflite	276552 bytes
+jadx-source/resources/assets/voices/friday_Aoede.ogg	13681 bytes
+jadx-source/resources/assets/voices/friday_Autonoe.ogg	15439 bytes
+jadx-source/resources/assets/voices/friday_Callirrhoe.ogg	14768 bytes
+jadx-source/resources/assets/voices/friday_Despina.ogg	13238 bytes
+jadx-source/resources/assets/voices/friday_Erinome.ogg	14468 bytes
+jadx-source/resources/assets/voices/friday_Gacrux.ogg	14820 bytes
+jadx-source/resources/assets/voices/friday_Kore.ogg	14214 bytes
+jadx-source/resources/assets/voices/friday_Laomedeia.ogg	14670 bytes
+jadx-source/resources/assets/voices/friday_Leda.ogg	14217 bytes
+jadx-source/resources/assets/voices/friday_Pulcherrima.ogg	13162 bytes
+jadx-source/resources/assets/voices/friday_Sulafat.ogg	15416 bytes
+jadx-source/resources/assets/voices/friday_Vindemiatrix.ogg	13057 bytes
+jadx-source/resources/assets/voices/friday_Zephyr.ogg	14413 bytes
+jadx-source/resources/assets/voices/maya_Aoede.ogg	15444 bytes
+jadx-source/resources/assets/voices/maya_Autonoe.ogg	17282 bytes
+jadx-source/resources/assets/voices/maya_Callirrhoe.ogg	14608 bytes
+jadx-source/resources/assets/voices/maya_Despina.ogg	14682 bytes
+jadx-source/resources/assets/voices/maya_Erinome.ogg	14633 bytes
+jadx-source/resources/assets/voices/maya_Gacrux.ogg	18444 bytes
+jadx-source/resources/assets/voices/maya_Kore.ogg	14128 bytes
+jadx-source/resources/assets/voices/maya_Laomedeia.ogg	14764 bytes
+jadx-source/resources/assets/voices/maya_Leda.ogg	14295 bytes
+jadx-source/resources/assets/voices/maya_Pulcherrima.ogg	15958 bytes
+jadx-source/resources/assets/voices/maya_Sulafat.ogg	16094 bytes
+jadx-source/resources/assets/voices/maya_Vindemiatrix.ogg	14536 bytes
+jadx-source/resources/assets/voices/maya_Zephyr.ogg	15809 bytes
+jadx-source/resources/assets/voices/venom_Achernar.ogg	19461 bytes
+jadx-source/resources/assets/voices/venom_Achird.ogg	18082 bytes
+jadx-source/resources/assets/voices/venom_Algenib.ogg	18146 bytes
+jadx-source/resources/assets/voices/venom_Algieba.ogg	18532 bytes
+jadx-source/resources/assets/voices/venom_Alnilam.ogg	21773 bytes
+jadx-source/resources/assets/voices/venom_Charon.ogg	18415 bytes
+jadx-source/resources/assets/voices/venom_Enceladus.ogg	18190 bytes
+jadx-source/resources/assets/voices/venom_Fenrir.ogg	19960 bytes
+jadx-source/resources/assets/voices/venom_Iapetus.ogg	22181 bytes
+jadx-source/resources/assets/voices/venom_Orus.ogg	18961 bytes
+jadx-source/resources/assets/voices/venom_Puck.ogg	18257 bytes
+jadx-source/resources/assets/voices/venom_Rasalgethi.ogg	18608 bytes
+jadx-source/resources/assets/voices/venom_Sadachbia.ogg	18515 bytes
+jadx-source/resources/assets/voices/venom_Sadaltager.ogg	18165 bytes
+jadx-source/resources/assets/voices/venom_Schedar.ogg	18632 bytes
+jadx-source/resources/assets/voices/venom_Umbriel.ogg	19993 bytes
+jadx-source/resources/assets/voices/venom_Zubenelgenubi.ogg	18368 bytes
+jadx-source/resources/assets/wakeword/embedding_model.tflite	1330312 bytes
+jadx-source/resources/assets/wakeword/hello_maya.tflite	638004 bytes
+jadx-source/resources/assets/wakeword/hey_maya.tflite	638004 bytes
+jadx-source/resources/assets/wakeword/melspectrogram.tflite	1092540 bytes
+jadx-source/resources/assets/wakeword/stage2_v7.tflite	617852 bytes
+jadx-source/resources/assets/wakeword/wake_up_maya.tflite	638004 bytes
+jadx-source/resources/lib/arm64-v8a/libandroidx.graphics.path.so	10096 bytes
+jadx-source/resources/lib/arm64-v8a/libbarhopper_v3.so	4946720 bytes
+jadx-source/resources/lib/arm64-v8a/libdatastore_shared_counter.so	7112 bytes
+jadx-source/resources/lib/arm64-v8a/libhunterstt_jni.so	335824 bytes
+jadx-source/resources/lib/arm64-v8a/libimage_processing_util_jni.so	28944 bytes
+jadx-source/resources/lib/arm64-v8a/libmaya_aec3.so	444104 bytes
+jadx-source/resources/lib/arm64-v8a/libmemembed_jni.so	385824 bytes
+jadx-source/resources/lib/arm64-v8a/libonnxruntime.so	17571152 bytes
+jadx-source/resources/lib/arm64-v8a/libpockettts_jni.so	1037088 bytes
+jadx-source/resources/lib/arm64-v8a/libtensorflowlite_jni.so	3401664 bytes
+jadx-source/resources/lib/arm64-v8a/libturndetector_jni.so	329224 bytes
+jadx-source/resources/lib/armeabi-v7a/libandroidx.graphics.path.so	7252 bytes
+jadx-source/resources/lib/armeabi-v7a/libbarhopper_v3.so	3244440 bytes
+jadx-source/resources/lib/armeabi-v7a/libdatastore_shared_counter.so	4416 bytes
+jadx-source/resources/lib/armeabi-v7a/libimage_processing_util_jni.so	21692 bytes
+jadx-source/resources/lib/armeabi-v7a/libmaya_aec3.so	273016 bytes
+jadx-source/resources/lib/armeabi-v7a/libtensorflowlite_jni.so	2247576 bytes
+
+SUMMARY
+.so: 17 files, 34296144 bytes
+.tflite: 13 files, 18847836 bytes
+.ogg: 43 files, 710479 bytes

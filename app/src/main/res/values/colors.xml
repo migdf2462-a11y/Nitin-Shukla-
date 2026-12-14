@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#000000</color>
+    <color name="maya_primary">#FF2E6BF2</color>
+    <color name="maya_navy_bg">#FF0B0E17</color>
+    <color name="maya_clay_day_bg">#FFF4F7FE</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
